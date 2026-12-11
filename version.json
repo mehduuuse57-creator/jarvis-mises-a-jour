@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.1",
-  "apk": "https://github.com/mehduuuse57-creator/jarvis-mises-a-jour/releases/download/v2.1/veyka-2.1.apk",
-  "sha256": "a7755fc9b3df118f06c575d5e4137dd05ad88fdb193eab70199bf6970c702cef",
-  "taille": 73958539,
-  "notes": "VEYKA 2.1 : serveur neuf par Tailscale, réveil local intégré"
+  "versionCode": 14,
+  "versionName": "2.1.1",
+  "apk": "https://github.com/mehduuuse57-creator/jarvis-mises-a-jour/releases/download/v2.1.1/veyka-2.1.1.apk",
+  "sha256": "a8c81364bfe9a3c1519d010b0522f5a2138bba1d7b502e1892bd8601b7559f0d",
+  "taille": 73958587,
+  "notes": "Nouveau serveur JARVIS (Tailscale)"
 }
